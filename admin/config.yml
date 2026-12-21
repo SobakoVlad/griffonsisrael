@@ -1,0 +1,81 @@
+# Конфигурация Sveltia CMS (совместима с Netlify / GitHub)
+# Если используете GitHub Pages или Cloudflare Pages — удобнее заходить через https://pagescms.org
+# (конфиг .pages.yml в корне проекта уже готов).
+
+backend:
+  name: git-gateway
+  branch: main
+
+locale: ru
+media_folder: assets
+public_folder: assets
+
+collections:
+  - name: settings
+    label: Контент сайта
+    files:
+      - name: site
+        label: Тексты, контакты и фотографии
+        file: content/site.json
+        fields:
+          - label: Контакты
+            name: contacts
+            widget: object
+            fields:
+              - { label: "WhatsApp (только цифры, напр. 972545586614 — скрыт на странице)", name: whatsappNumber, widget: string }
+              - { label: "Ссылка на Facebook", name: facebookUrl, widget: string, required: false }
+              - { label: "Ссылка на Instagram (необязательно)", name: instagramUrl, widget: string, required: false }
+          - label: Фотографии
+            name: images
+            widget: object
+            fields:
+              - { label: "Главное фото", name: hero, widget: image }
+              - { label: "Фото 1 — Брюссельский гриффон", name: brussels, widget: image }
+              - { label: "Фото 2 — Чёрный бельгийский гриффон", name: belgianBlack, widget: image }
+              - { label: "Фото 3 — Пти-брабансон", name: brabancon, widget: image }
+              - { label: "Фото 4 — Чёрно-подпалый бельгийский гриффон", name: belgianTan, widget: image }
+          - label: "Иврит (עברית)"
+            name: he
+            widget: object
+            fields:
+              - { label: "Заголовок", name: heroTitle, widget: string }
+              - { label: "Подзаголовок", name: eyebrow, widget: string }
+              - { label: "Основной текст", name: heroText, widget: text }
+              - { label: "Кнопка WhatsApp", name: ctaButton, widget: string }
+              - { label: "Заголовок галереи", name: galleryTitle, widget: string }
+              - { label: "Подпись фото 1", name: capBrussels, widget: string }
+              - { label: "Подпись фото 2", name: capBelgianBlack, widget: string }
+              - { label: "Подпись фото 3", name: capBrabancon, widget: string }
+              - { label: "Подпись фото 4", name: capBelgianTan, widget: string }
+              - { label: "Заголовок контактов", name: contactRibbon, widget: string }
+              - { label: "Строка в подвале", name: footerMeta, widget: string }
+          - label: "Русский"
+            name: ru
+            widget: object
+            fields:
+              - { label: "Заголовок", name: heroTitle, widget: string }
+              - { label: "Подзаголовок", name: eyebrow, widget: string }
+              - { label: "Основной текст", name: heroText, widget: text }
+              - { label: "Кнопка WhatsApp", name: ctaButton, widget: string }
+              - { label: "Заголовок галереи", name: galleryTitle, widget: string }
+              - { label: "Подпись фото 1", name: capBrussels, widget: string }
+              - { label: "Подпись фото 2", name: capBelgianBlack, widget: string }
+              - { label: "Подпись фото 3", name: capBrabancon, widget: string }
+              - { label: "Подпись фото 4", name: capBelgianTan, widget: string }
+              - { label: "Заголовок контактов", name: contactRibbon, widget: string }
+              - { label: "Строка в подвале", name: footerMeta, widget: string }
+          - label: "English"
+            name: en
+            widget: object
+            fields:
+              - { label: "Title", name: heroTitle, widget: string }
+              - { label: "Subtitle", name: eyebrow, widget: string }
+              - { label: "Main text", name: heroText, widget: text }
+              - { label: "WhatsApp button", name: ctaButton, widget: string }
+              - { label: "Gallery title", name: galleryTitle, widget: string }
+              - { label: "Photo 1 caption", name: capBrussels, widget: string }
+              - { label: "Photo 2 caption", name: capBelgianBlack, widget: string }
+              - { label: "Photo 3 caption", name: capBrabancon, widget: string }
+              - { label: "Photo 4 caption", name: capBelgianTan, widget: string }
+              - { label: "Contact heading", name: contactRibbon, widget: string }
+              - { label: "Footer owner line", name: footerMeta, widget: string }

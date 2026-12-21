@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+# Замените домен ниже на ваш реальный адрес сайта после публикации
+Sitemap: https://griffonsisrael.com/sitemap.xml
