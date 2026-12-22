@@ -3,7 +3,8 @@
 # (конфиг .pages.yml в корне проекта уже готов).
 
 backend:
-  name: git-gateway
+  name: github
+  repo: SobakoVlad/griffonsisrael
   branch: main
 
 locale: ru
