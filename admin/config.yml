@@ -6,6 +6,7 @@ backend:
   name: github
   repo: SobakoVlad/griffonsisrael
   branch: main
+  auth_methods: [token]
 
 locale: ru
 media_folder: assets
