@@ -2,14 +2,14 @@
   "contacts": {
     "whatsappNumber": "972545586614",
     "facebookUrl": "https://www.facebook.com/andreana.sapozhnikova",
-    "instagramUrl": ""
+    "instagramUrl": "https://www.instagram.com/top_griffondogs_andreana"
   },
   "images": {
     "hero": "assets/hero-griffons.jpg?v=6dogs",
-    "brussels": "assets/breed-brussels.jpg",
-    "belgianBlack": "assets/breed-belgian-black.jpg",
-    "brabancon": "assets/breed-brabancon.jpg",
-    "belgianTan": "assets/breed-belgian-tan.jpg"
+    "brussels": "assets/breed-brussels.jpg?v=small",
+    "belgianBlack": "assets/breed-belgian-black.jpg?v=small",
+    "brabancon": "assets/breed-brabancon.jpg?v=small",
+    "belgianTan": "assets/breed-belgian-tan.jpg?v=small"
   },
   "he": {
     "title": "גריפונים בישראל — גורי גריפון בריסלי, בלגי ופטי ברבנסון | Andreana Kennel",
@@ -36,7 +36,7 @@
     "footerMeta": "Andreana Kennel · אנדריאנה ספוז'ניקוב · ישראל",
     "socialLabel": "עקבו אחרינו",
     "whatsappPrefill": "שלום אנדריאנה, אשמח לקבל פרטים על הגריפונים ב-Andreana Kennel.",
-    "altHero": "גריפון בריסלי אדום, גריפון בלגי שחור ופטי ברבנסון בישראל, Andreana Kennel",
+    "altHero": "שישה גריפונים בוגרים: גריפון בריסלי, גריפון בלגי ופטי ברבנסון בכל הצבעים, Andreana Kennel בישראל",
     "altBrussels": "גריפון בריסלי אדום בישראל, Andreana Kennel",
     "altBelgianBlack": "גריפון בלגי שחור בישראל, Andreana Kennel",
     "altBrabancon": "פטי ברבנסון (ברבנסון קטן) אדום בישראל, Andreana Kennel",
@@ -67,7 +67,7 @@
     "footerMeta": "Andreana Kennel · Андриана Сапожникова · Израиль",
     "socialLabel": "Мы в соцсетях",
     "whatsappPrefill": "Здравствуйте, Андриана! Хочу узнать подробнее о гриффонах в Andreana Kennel.",
-    "altHero": "Брюссельский гриффон, бельгийский гриффон и пти-брабансон в Израиле, Andreana Kennel",
+    "altHero": "Шесть взрослых гриффонов: брюссельский, бельгийский и пти-брабансон всех окрасов, Andreana Kennel в Израиле",
     "altBrussels": "Брюссельский гриффон в Израиле, Andreana Kennel",
     "altBelgianBlack": "Чёрный бельгийский гриффон в Израиле, Andreana Kennel",
     "altBrabancon": "Рыжий пти-брабансон в Израиле, Andreana Kennel",
@@ -98,7 +98,7 @@
     "footerMeta": "Andreana Kennel · Andriana Sapozhnikov · Israel",
     "socialLabel": "Follow us",
     "whatsappPrefill": "Hello Andriana, I would like to inquire about Griffons at Andreana Kennel.",
-    "altHero": "Brussels Griffon, black Belgian Griffon, and Petit Brabançon in Israel, Andreana Kennel",
+    "altHero": "Six adult griffons: Brussels griffon, Belgian griffon and Petit Brabancon in all colours, Andreana Kennel in Israel",
     "altBrussels": "Red Brussels Griffon in Israel, Andreana Kennel",
     "altBelgianBlack": "Black Belgian Griffon in Israel, Andreana Kennel",
     "altBrabancon": "Red Petit Brabançon in Israel, Andreana Kennel",
